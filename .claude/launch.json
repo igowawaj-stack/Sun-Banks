@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "game",
+      "runtimeExecutable": "powershell.exe",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\s\\539281722465\\scratchpad\\serve.ps1", "-Root", "C:\\Users\\Lenovo\\Claude Code\\Sun Banks\\src", "-Port", "8765"],
+      "port": 8765
+    }
+  ]
+}

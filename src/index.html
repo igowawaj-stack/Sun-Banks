@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src * data: blob:;">
+  <title>NEON BAY</title>
+  <link rel="stylesheet" href="src/world/world.css">
+</head>
+<body>
+  <canvas id="game" tabindex="0"></canvas>
+  <div id="loading"><div class="logo">NEON<span>BAY</span></div><div class="lw"><div id="bar"></div></div><div id="loadtxt">Starting engine...</div>
+    <div class="tip">Graphics start on Potato so any computer can load in. Turn them up any time in Settings.</div></div>
+  <div id="start" class="hidden"><div class="logo">NEON<span>BAY</span></div><div class="sub">Ashino City · 22:30</div><div class="btns"><button id="btnspec">🎥 Spectate</button><button id="btnplay" class="alt">Play</button><button id="btnnew">↺ New Game</button><button id="btnset" class="alt">Settings</button></div>
+    <div class="keys"><b>Spectate:</b> automatic cinematic tour of every city and landscape · Space next shot · move the mouse (drag) or WASD/Q/E to take the camera · Tab back to the tour · wheel speed · Enter = drop in and play here<br><b>Play:</b> WASD move · Shift sprint · Space jump · F fly mode (wheel = speed, Space/C up/down) · M map (click to travel) · E enter shops/clubs/elevator · buy guns at Ammo Nation: 1-9 pick, click fire, right-click aim, R reload, G holster · hold T fast-forward time · N next song · H hide HUD · F3 FPS · Esc menu (all keys rebindable)</div></div>
+  <div id="hud" class="hidden"><div id="region"></div><div id="clock"></div><div id="toast"></div><div id="cross"></div><canvas id="minimap" class="hidden"></canvas><div id="spechint" class="hidden">SPECTATING · Space next shot · drag / WASD free camera · Tab tour · M map · hold T time-lapse · Enter play · N next song · Esc menu</div><div id="lockhint" class="hidden">Click the screen to capture the mouse (or just drag to look) · Esc menu</div></div>
+  <div id="panel" class="hidden">
+    <div id="pnav"><button data-v="resume">▸ Resume</button><button data-v="pause">Menu</button><button data-v="map">Map</button><button data-v="settings">Settings</button></div>
+    <div id="pbody"></div>
+  </div>
+  <div id="fps" class="hidden"></div>
+  <canvas id="mapov" class="hidden"></canvas>
+  <script src="vendor/three.min.js"></script>
+  <script src="vendor/BufferGeometryUtils.js"></script>
+  <script src="src/world/mapdata.js"></script>
+  <script src="src/world/core.js"></script>
+  <script src="src/world/settings.js"></script>
+  <script src="src/world/perf.js"></script>
+  <script src="src/world/audio.js"></script>
+  <script src="src/world/terrain.js"></script>
+  <script src="src/world/water.js"></script>
+  <script src="src/world/sky.js"></script>
+  <script src="src/world/vegetation.js"></script>
+  <script src="src/world/climate.js"></script>
+  <script src="src/world/shopfront.js"></script>
+  <script src="src/world/buildings.js"></script>
+  <script src="src/world/houses.js"></script>
+  <script src="src/world/roadnet.js"></script>
+  <script src="src/world/roads.js"></script>
+  <script src="src/world/waterfront.js"></script>
+  <script src="src/world/signals.js"></script>
+  <script src="src/world/cityfill.js"></script>
+  <script src="src/world/city.js"></script>
+  <script src="src/world/powerlines.js"></script>
+  <script src="src/world/peninsula.js"></script>
+  <script src="src/world/places.js"></script>
+  <script src="src/world/planes.js"></script>
+  <script src="src/world/car.js"></script>
+  <script src="src/world/garage.js"></script>
+  <script src="src/world/repair.js"></script>
+  <script src="src/world/wildlife.js"></script>
+  <script src="src/world/fireflies.js"></script>
+  <script src="src/world/weapons.js"></script>
+  <script src="src/world/interiors.js"></script>
+  <script src="src/world/ashino.js"></script>
+  <script src="src/world/intro.js"></script>
+  <script src="src/world/phone.js"></script>
+  <script src="src/world/post.js"></script>
+  <script src="src/world/gps.js"></script>
+  <script src="src/world/map.js"></script>
+  <script src="src/world/ui.js"></script>
+  <script src="src/world/game.js"></script>
+</body>
+</html>
